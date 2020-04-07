@@ -2,7 +2,7 @@
 
 ## Features
 
-_No new features current exist in the extension_
+_No new features currently exist in the extension_
 
 ## Bug Fixes
 
