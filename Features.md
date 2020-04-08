@@ -5,5 +5,5 @@
 _No new features currently exist in the extension_
 
 ## Bug Fixes
-
+* `[v3.0.1]` Fixed the main and breeding stable table state not persisting for long enough.
 * `[v3.0.0]` Fixed the progeny list not being paginated, sortable, or filterable on the horse info page.
