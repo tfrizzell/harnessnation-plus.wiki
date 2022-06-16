@@ -10,6 +10,14 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>June 15, 2022</date></td>
+      <td><code>3.6.0</code></td>
+      <td>
+        - <code>[Enhancement]</code> Added common ancestor shading when viewing horse pedigree
+        - <code>[Bug]</code> Updated module loading method to address timing inconsistencies
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>May 24, 2022</date></td>
       <td><code>3.5.0</code></td>
       <td>
