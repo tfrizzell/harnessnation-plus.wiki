@@ -13,7 +13,7 @@
       <td><date>June 15, 2022</date></td>
       <td><code>3.6.0</code></td>
       <td>
-        - <code>[Enhancement]</code> Added common ancestor shading when viewing horse pedigree
+        - <code>[Enhancement]</code> Added common ancestor shading when viewing horse pedigree<br/>
         - <code>[Bug]</code> Updated module loading method to address timing inconsistencies
       </td>
     </tr>
