@@ -10,6 +10,13 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>July 1, 2022</date></td>
+      <td><code>3.6.1</code></td>
+      <td>
+        - <code>[Bug]</code> Fixed timing bug that sometimes caused DataTables settings to not be used
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>June 15, 2022</date></td>
       <td><code>3.6.0</code></td>
       <td>
