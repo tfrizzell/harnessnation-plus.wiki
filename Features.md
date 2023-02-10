@@ -11,7 +11,7 @@
   <tbody>
     <tr valign="top">
       <td><date>February 8, 2023</date></td>
-      <td><code>3.7.2/code></td>
+      <td><code>3.7.2</code></td>
       <td>
         - <code>[Bug]</code> Ensured stallion data is loaded into cache when fetching by id<br/>
         - <code>[Bug]</code> Fixed compatibility issues with Firefox<br/>
