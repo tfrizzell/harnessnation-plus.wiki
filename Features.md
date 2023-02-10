@@ -10,6 +10,38 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>February 8, 2023</date></td>
+      <td><code>3.7.2/code></td>
+      <td>
+        - <code>[Bug]</code> Ensured stallion data is loaded into cache when fetching by id
+        - <code>[Bug]</code> Fixed compatibility issues with Firefox
+        - <code>[Bug]</code> Fixed horse pedigree shading feature broken since `v3.7.0`
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>February 7, 2023</date></td>
+      <td><code>3.7.1</code></td>
+      <td>
+        - <code>[Bug]</code> Fixed bug where stallion score badge may appear twice on a horse's info page
+        - <code>[Bug]</code> Updated sanity checks to prevent stallion score computations from being done when not needed
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>February 7, 2023</date></td>
+      <td><code>3.7.0</code></td>
+      <td>
+        - <code>[Feature]</code> Added new stallion score feature
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>October 5, 2022</date></td>
+      <td><code>3.6.2</code></td>
+      <td>
+        - <code>[Enhancement]</code> Updated the way common ancestors are highlighted in horse pedigrees
+        - <code>[Bug]</code> Fixed timing issue that caused DataTables extension to work unreliably
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>July 1, 2022</date></td>
       <td><code>3.6.1</code></td>
       <td>
