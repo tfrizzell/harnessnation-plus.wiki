@@ -10,14 +10,14 @@
   </thead>
   <tbody>
     <tr valign="top">
-      <td><date>February 16, 2023</date></td>
+      <td><date>Feb 16, 2023</date></td>
       <td><code>3.7.2.1</code><br/><sub><i>(Firefox only)</i></sub></td>
       <td>
         - <code>[Enhancement]</code> Replaced use of local copies of firebase and firestore libraries with imports directly from Google CDN
       </td>
     </tr>
     <tr valign="top">
-      <td><date>February 8, 2023</date></td>
+      <td><date>Feb 8, 2023</date></td>
       <td><code>3.7.2</code></td>
       <td>
         - <code>[Bug]</code> Ensured stallion data is loaded into cache when fetching by id<br/>
@@ -26,7 +26,7 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>February 7, 2023</date></td>
+      <td><date>Feb 7, 2023</date></td>
       <td><code>3.7.1</code></td>
       <td>
         - <code>[Bug]</code> Fixed bug where stallion score badge may appear twice on a horse's info page<br/>
@@ -34,14 +34,14 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>February 7, 2023</date></td>
+      <td><date>Feb 7, 2023</date></td>
       <td><code>3.7.0</code></td>
       <td>
         - <code>[Feature]</code> Added new stallion score feature
       </td>
     </tr>
     <tr valign="top">
-      <td><date>October 5, 2022</date></td>
+      <td><date>Oct 5, 2022</date></td>
       <td><code>3.6.2</code></td>
       <td>
         - <code>[Enhancement]</code> Updated the way common ancestors are highlighted in horse pedigrees<br/>
@@ -49,14 +49,14 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>July 1, 2022</date></td>
+      <td><date>Jul 1, 2022</date></td>
       <td><code>3.6.1</code></td>
       <td>
         - <code>[Bug]</code> Fixed timing bug that sometimes caused DataTables settings to not be used
       </td>
     </tr>
     <tr valign="top">
-      <td><date>June 15, 2022</date></td>
+      <td><date>Jun 15, 2022</date></td>
       <td><code>3.6.0</code></td>
       <td>
         - <code>[Enhancement]</code> Added common ancestor shading when viewing horse pedigree<br/>
@@ -79,7 +79,7 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>March 17, 2022</date></td>
+      <td><date>Mar 17, 2022</date></td>
       <td><code>3.4.1</code></td>
       <td>
         - <code>[Bug]</code> Fixed Firefox review and compatibility issues<br />
@@ -87,14 +87,14 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>February 28, 2022</date></td>
+      <td><date>Feb 28, 2022</date></td>
       <td><code>3.4.0</code></td>
       <td>
         - <code>[Feature]</code> Added breeding stable broodmare report export (csv)
       </td>
     </tr>
     <tr valign="top">
-      <td><date>January 19, 2022</date></td>
+      <td><date>Jan 19, 2022</date></td>
       <td><code>3.3.1</code></td>
       <td>
         - <code>[Bug]</code> Switched from options_page to options_ui<br />
@@ -102,21 +102,21 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>January 17, 2022</date></td>
+      <td><date>Jan 17, 2022</date></td>
       <td><code>3.3.0</code></td>
       <td>
         - <code>[Feature]</code> Added stallion registry report export (csv)
       </td>
     </tr>
     <tr valign="top">
-      <td><date>January 7, 2022</date></td>
+      <td><date>Jan 7, 2022</date></td>
       <td><code>3.2.1</code></td>
       <td>
         - <code>[Bug]</code> Fixed bloodline search cache clearing functionality
       </td>
     </tr>
     <tr valign="top">
-      <td><date>January 7, 2022</date></td>
+      <td><date>Jan 7, 2022</date></td>
       <td><code>3.2.0</code></td>
       <td>
         - <code>[Feature]</code> Added stallion registry bloodline search feature<br />
@@ -125,7 +125,7 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>January 3, 2022</date></td>
+      <td><date>Jan 3, 2022</date></td>
       <td><code>3.1.0</code></td>
       <td>
         - <code>[Feature]</code> Added stud fee calculator with two formula options: APEX_FORMULA and RIDGE_FORMULA<br />
@@ -133,14 +133,14 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>April 7, 2020</date></td>
+      <td><date>Apr 7, 2020</date></td>
       <td><code>3.0.1</code></td>
       <td>
         - <code>[Enhancement]</code> Fixed the main and breeding stable table state not persisting for long enough
       </td>
     </tr>
     <tr valign="top">
-      <td><date>April 5, 2020</date></td>
+      <td><date>Apr 5, 2020</date></td>
       <td><code>3.0.0</code></td>
       <td>
         - <code>[Enhancement]</code> Fixed the progeny list not being paginated, sortable, or filterable on the horse info page
