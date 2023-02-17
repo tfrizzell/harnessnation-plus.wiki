@@ -10,6 +10,13 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>February 16, 2023</date></td>
+      <td><code>3.7.2.1</code><br/><sub><i>(Firefox only)</i></sub></td>
+      <td>
+        - <code>[Enhancement]</code> Replaced use of local copies of firebase and firestore libraries with imports directly from Google CDN
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>February 8, 2023</date></td>
       <td><code>3.7.2</code></td>
       <td>
