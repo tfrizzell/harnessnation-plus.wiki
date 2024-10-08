@@ -33,10 +33,11 @@
       </td>
     </tr>
     <tr valign="top">
-      <td><date>February 16, 2023</date></td>
+      <td><date>March 26, 2023</date></td>
       <td><code>3.7.3</td>
       <td>
-        - <code>[Enhancement]</code> Replaced use of local copies of firebase and firestore libraries with imports directly from Google CDN
+        - <code>[Enhancement]</code> Added stallion scores to the horse pedigree view<br/>
+        - <code>[Bug]</code> Fixed an issue rendering tooltip icons
       </td>
     </tr>
     <tr valign="top">
