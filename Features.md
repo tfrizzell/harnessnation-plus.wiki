@@ -10,6 +10,36 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>October 4, 2024</date></td>
+      <td><code>3.7.6</td>
+      <td>
+        - <code>[Bug]</code> Fixed a bug where the stallion score would sometimes show up twice on a horse info page
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>July 2, 2024</date></td>
+      <td><code>3.7.5</td>
+      <td>
+        - <code>[Bug]</code> Fixed inconsistencies with downloading breeding report files
+        - <code>[Bug]</code> Fixed bug causing the bloodline search to fail in Firefox
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>February 25, 2024</date></td>
+      <td><code>3.7.4</td>
+      <td>
+        - <code>[Bug]</code> Fixed a bug causing the stallion score update process to exit before completion
+        - <code>[Bug]</code> Fixed an issue rendering tooltips
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>February 16, 2023</date></td>
+      <td><code>3.7.3</td>
+      <td>
+        - <code>[Enhancement]</code> Replaced use of local copies of firebase and firestore libraries with imports directly from Google CDN
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>February 16, 2023</date></td>
       <td><code>3.7.2.1</code><br/><sub><i>(Firefox only)</i></sub></td>
       <td>
