@@ -20,7 +20,7 @@
       <td><date>July 2, 2024</date></td>
       <td><code>3.7.5</td>
       <td>
-        - <code>[Bug]</code> Fixed inconsistencies with downloading breeding report files
+        - <code>[Bug]</code> Fixed inconsistencies with downloading breeding report files<br/>
         - <code>[Bug]</code> Fixed bug causing the bloodline search to fail in Firefox
       </td>
     </tr>
@@ -28,7 +28,7 @@
       <td><date>February 25, 2024</date></td>
       <td><code>3.7.4</td>
       <td>
-        - <code>[Bug]</code> Fixed a bug causing the stallion score update process to exit before completion
+        - <code>[Bug]</code> Fixed a bug causing the stallion score update process to exit before completion<br/>
         - <code>[Bug]</code> Fixed an issue rendering tooltips
       </td>
     </tr>
