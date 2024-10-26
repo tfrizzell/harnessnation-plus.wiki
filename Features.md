@@ -11,7 +11,7 @@
   <tbody>
     <tr valign="top">
       <td><date>October 24, 2024</date></td>
-      <td><code>3.7.6.1</code><br/><sub><i>(Chromium-based only)</i></sub></td>
+      <td><code>3.7.6.1</code><br/><sub><i>(Chrome, Edge)</i></sub></td>
       <td>
         - <code>[Bug]</code> Fixed an issue with `manifest.json` and browsers updated `Content-Security-Policy` that broke functionality
       </td>
@@ -49,7 +49,7 @@
     </tr>
     <tr valign="top">
       <td><date>February 16, 2023</date></td>
-      <td><code>3.7.2.1</code><br/><sub><i>(Firefox only)</i></sub></td>
+      <td><code>3.7.2.1</code><br/><sub><i>(Firefox)</i></sub></td>
       <td>
         - <code>[Enhancement]</code> Replaced use of local copies of firebase and firestore libraries with imports directly from Google CDN
       </td>
