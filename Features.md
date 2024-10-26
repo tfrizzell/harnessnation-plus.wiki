@@ -10,6 +10,13 @@
   </thead>
   <tbody>
     <tr valign="top">
+      <td><date>October 24, 2024</date></td>
+      <td><code>3.7.6.1</code><br/><sub><i>(Chromium-based only)</i></sub></td>
+      <td>
+        - <code>[Bug]</code> Fixed an issue with `manifest.json` and browsers updated `Content-Security-Policy` that broke functionality
+      </td>
+    </tr>
+    <tr valign="top">
       <td><date>October 4, 2024</date></td>
       <td><code>3.7.6</td>
       <td>
