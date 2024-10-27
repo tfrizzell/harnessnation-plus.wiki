@@ -13,10 +13,10 @@
       <td><date>October 27, 2024</date></td>
       <td><code>3.8.0</code></td>
       <td>
-        - <code>[Feature]</code> Added new "copy training" feature for the training centre
-        - <code>[Enhancement]</code> Switched from an options page to a settings popup
-        - <code>[Enhancement]</code> Updated the grouping thresholds for stallion scores
-        - <code>[Enhancement]</code> Updated extension branding
+        - <code>[Feature]</code> Added new "copy training" feature for the training centre<br/>
+        - <code>[Enhancement]</code> Switched from an options page to a settings popup<br/>
+        - <code>[Enhancement]</code> Updated the grouping thresholds for stallion scores<br/>
+        - <code>[Enhancement]</code> Updated extension branding<br/>
         - <code>[Bug]</code> Fixed an issue preventing breeding reports from downloading in Firefox
       </td>
     </tr>
