@@ -11,6 +11,13 @@
   <tbody>
     <tr valign="top">
       <td><date>October 27, 2024</date></td>
+      <td><code>3.8.0.1</code><br/><sub><i>(Firefox)</i></sub></td>
+      <td>
+        - <code>[Bug]</code> Fixed a bug in the way breeding reports are created
+      </td>
+    </tr>
+    <tr valign="top">
+      <td><date>October 27, 2024</date></td>
       <td><code>3.8.0</code></td>
       <td>
         - <code>[Feature]</code> Added new "copy training" feature for the training centre<br/>
