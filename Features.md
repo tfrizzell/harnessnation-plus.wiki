@@ -1,4 +1,4 @@
-Below are the new features brought to the [HarnessNation](https://www.harnessnation.com) experience by the **HarnessNation+** extension:
+**HarnessNation+** aims to improve your experience on [HarnessNation](https://www.harnessnation.com) by adding the features detailed on this page.
 
 ## Bloodline Search
 
