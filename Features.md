@@ -1,5 +1,3 @@
-**HarnessNation+** aims to improve your experience on [HarnessNation](https://www.harnessnation.com) by adding the features detailed on this page.
-
 ## Bloodline Search
 
 **Harnessnation+**'s bloodline search feature allows for a multi-generational search of the public stallion registry so that users can look for sons, grandsons, great-grandsons, and so on.
