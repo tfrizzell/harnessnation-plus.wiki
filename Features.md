@@ -1,4 +1,4 @@
-Below are the new features brought to your [HarnessNation](https://www.harnessnation.com) experience by the HarnessNation+ extension:
+Below are the new features brought to your [HarnessNation](https://www.harnessnation.com) experience by the **HarnessNation+** extension:
 
 ## Stallion Scores
 
