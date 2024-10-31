@@ -2,10 +2,13 @@
 
 ## Version 3.8
 
-### 3.8.0.1 *(Firefox)*
+### 3.8.0.1
 
 **Release Date**  
 <date>October 27, 2024</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                                     |
@@ -17,6 +20,11 @@
 **Release Date**  
 <date>October 27, 2024</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type**    | **Description**                                                        |
 |:------------|:-----------------------------------------------------------------------|
@@ -24,16 +32,20 @@
 | Enhancement | Switched from an options page to a settings popup                      |
 | Enhancement | Updated the grouping thresholds for stallion scores                    |
 | Enhancement | Updated extension branding                                             |
-| Bug         | Fixed an issue preventing breeding reports from downloading in Firefox |
+| Bug         | Fixed an issue preventing breeding reports from downloading in Mozilla Firefox |
 
 
 
 ## Version 3.7
 
-### 3.7.6.1 *(Google Chrome, Microsoft Edge)*
+### 3.7.6.1
 
 **Release Date**  
 <date>October 24, 2024</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                                                                                         |
@@ -45,6 +57,11 @@
 **Release Date**  
 <date>October 4, 2024</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                                         |
 |:---------|:----------------------------------------------------------------------------------------|
@@ -55,16 +72,26 @@
 **Release Date**  
 <date>July 2, 2024</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                              |
 |:---------|:-------------------------------------------------------------|
 | Bug      | Fixed inconsistencies with downloading breeding report files |
-| Bug      | Fixed a bug causing the bloodline search to fail in Firefox  |
+| Bug      | Fixed a bug causing the bloodline search to fail in Mozilla Firefox  |
 
 ### 3.7.4
 
 **Release Date**  
 <date>February 25, 2024</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                                                                 |
@@ -77,16 +104,24 @@
 **Release Date**  
 <date>March 26, 2023</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type**    | **Description**                                  |
 |:------------|:-------------------------------------------------|
 | Enhancement | Added stallion scores to the horse pedigree view |
 | Bug         | Fixed an issue rendering tooltip icons           |
 
-### 3.7.2.1 *(Firefox)*
+### 3.7.2.1
 
 **Release Date**  
 <date>February 16, 2023</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type**    | **Description**                                                                                        |
@@ -98,17 +133,27 @@
 **Release Date**  
 <date>February 8, 2023</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                |
 |:---------|:---------------------------------------------------------------|
 | Bug      | Ensured stallion data is loaded into cache when fetching by id |
-| Bug      | Fixed compatibility issues with Firefox                        |
+| Bug      | Fixed compatibility issues with Mozilla Firefox                        |
 | Bug      | Fixed horse pedigree shading feature broken since `v3.7.0`     |
 
 ### 3.7.1
 
 **Release Date**  
 <date>February 7, 2023</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                                                                              |
@@ -120,6 +165,11 @@
 
 **Release Date**  
 <date>February 7, 2023</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                  |
@@ -135,6 +185,11 @@
 **Release Date**  
 <date>October 5, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type**    | **Description**                                                        |
 |:------------|:-----------------------------------------------------------------------|
@@ -146,6 +201,11 @@
 **Release Date**  
 <date>July 1, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                           |
 |:---------|:--------------------------------------------------------------------------|
@@ -156,6 +216,11 @@
 **Release Date**  
 <date>June 15, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type**    | **Description**                                                 |
 |:------------|:----------------------------------------------------------------|
@@ -165,12 +230,17 @@
 
 
 
-## Version 3.6
+## Version 3.5
 
 ### 3.5.0
 
 **Release Date**  
 <date>May 24, 2022</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type**    | **Description**                          |
@@ -186,6 +256,11 @@
 **Release Date**  
 <date>May 13, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                                  |
 |:---------|:---------------------------------------------------------------------------------|
@@ -197,16 +272,26 @@
 **Release Date**  
 <date>March 17, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                               |
 |:---------|:----------------------------------------------|
-| Bug      | Fixed Firefox review and compatibility issues |
+| Bug      | Fixed Mozilla Firefox review and compatibility issues |
 | Bug      | Added "Stake Earnings" to breeding report     |
 
 ### 3.4.0
 
 **Release Date**  
 <date>February 28, 2022</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                                     |
@@ -222,6 +307,11 @@
 **Release Date**  
 <date>January 19, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                       |
 |:---------|:----------------------------------------------------------------------|
@@ -232,6 +322,11 @@
 
 **Release Date**  
 <date>January 17, 2022</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
 | **Type** | **Description**                             |
@@ -247,6 +342,9 @@
 **Release Date**  
 <date>January 7, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                     |
 |:---------|:----------------------------------------------------|
@@ -256,6 +354,9 @@
 
 **Release Date**  
 <date>January 7, 2022</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
 
 **Change Log**  
 | **Type**    | **Description**                                                 |
@@ -273,6 +374,9 @@
 **Release Date**  
 <date>January 3, 2022</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+
 **Change Log**  
 | **Type** | **Description**                                                                        |
 |:---------|:---------------------------------------------------------------------------------------|
@@ -288,6 +392,9 @@
 **Release Date**  
 <date>April 7, 2020</date>
 
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+
 **Change Log**  
 | **Type**    | **Description**                                                               |
 |:------------|:------------------------------------------------------------------------------|
@@ -297,6 +404,9 @@
 
 **Release Date**  
 <date>April 5, 2020</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
 
 **Change Log**  
 | **Type**    | **Description**                                                                            |
