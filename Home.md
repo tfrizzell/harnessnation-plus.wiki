@@ -24,7 +24,7 @@ Other Chromium-based browsers, such as Brave, Opera, and Vivaldi are compatible 
 
 ## Version History
 
-See the [version history page](./Version-History) for information about the progression of **harnessNation+** over time.
+See the [version history page](./Version-History) for information about the progression of **HarnessNation+** over time.
 
 <p align="right">
   <a href="https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml"><img src="https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml/badge.svg" /></a>
