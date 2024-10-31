@@ -1,5 +1,3 @@
-Below is a history of every version of **HarnessNation+** released going back to version 3.0.0, including a change log providing an overview of the changes in each version.
-
 ## Version 3
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
