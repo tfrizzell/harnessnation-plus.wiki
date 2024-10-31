@@ -2,7 +2,9 @@ Below are the new features brought to the[HarnessNation](https://www.harnessnati
 
 ## Bloodline Search
 
-**Harnessnation+**'s bloodline search feature allows for a multi-generational search of the public stallion registry so that users can look for sons, grandsons, great-grandsons, and so on. _The number of generations searched is configurable through the **HarnessNation+** settings popup by clicking on the ![](../raw/refs/heads/main/icons/hn-plus16.png) icon in your browser's extensions bar and looking under the "Stallion Registry" section in the "Stallions" tab._
+**Harnessnation+**'s bloodline search feature allows for a multi-generational search of the public stallion registry so that users can look for sons, grandsons, great-grandsons, and so on.
+
+<sup>_The number of generations searched is configurable through the **HarnessNation+** settings popup by clicking on the ![](../raw/refs/heads/main/icons/hn-plus16.png) icon in your browser's extensions bar and looking under the "Stallion Registry" section in the "Stallions" tab._</sup>
 
 ![](../raw/refs/heads/main/web-store/feature-bloodline-search.png)
 
