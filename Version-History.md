@@ -1,6 +1,6 @@
 **HarnessNation+** is intended to enhance the user experience of players of [HarnessNation](https://www.harnessnation.com/). In doing so, we've implemented the following features, bug fixes, and other enhancements.
 
-## Version 3.8
+## Version 3
 
 ### 3.8.0.1
 
@@ -35,8 +35,6 @@
 | Bug         | Fixed an issue preventing breeding reports from downloading in Mozilla Firefox |
 
 
-
-## Version 3.7
 
 ### 3.7.6.1
 
@@ -178,8 +176,6 @@
 
 
 
-## Version 3.6
-
 ### 3.6.2
 
 **Release Date**  
@@ -229,9 +225,6 @@
 
 
 
-
-## Version 3.5
-
 ### 3.5.0
 
 **Release Date**  
@@ -248,8 +241,6 @@
 | Enhancement | Upgraded from manifest v2 to manifest v3 |
 
 
-
-## Version 3.4
 
 ### 3.4.2
 
@@ -300,8 +291,6 @@
 
 
 
-## Version 3.3
-
 ### 3.3.1
 
 **Release Date**  
@@ -335,8 +324,6 @@
 
 
 
-## Version 3.2
-
 ### 3.2.1
 
 **Release Date**  
@@ -367,8 +354,6 @@
 
 
 
-## Version 3.1
-
 ### 3.1.0
 
 **Release Date**  
@@ -384,8 +369,6 @@
 | Feature  | Added option page to be able to manage supported options                               |
 
 
-
-## Version 3.0
 
 ### 3.0.1
 
@@ -412,3 +395,11 @@
 | **Type**    | **Description**                                                                            |
 |:------------|:-------------------------------------------------------------------------------------------|
 | Enhancement | Fixed the progeny list not being paginated, sortable, or filterable on the horse info page |
+
+## Version 2
+
+**HarnessNation+** verison 2 was an extension for Google Chrome and Mozilla Firefox written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
+
+## Verison 1
+
+**HarnessNation+** verison 1 was an extension for Google Chrome written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
