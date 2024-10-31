@@ -1,5 +1,3 @@
-[![build and test](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml)
-
 Enhance your [HarnessNation](https://www.harnessnation.com) experience with a convenient browser extension!
 
 ## Features
@@ -27,3 +25,7 @@ Other Chromium-based browsers, such as Brave, Opera, and Vivaldi are compatible 
 ## Version History
 
 See the [version history page](./Version-History) for information about the progression of **harnessNation+** over time.
+
+****
+
+[![build and test](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml)
