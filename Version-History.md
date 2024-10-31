@@ -2,7 +2,7 @@ Below is a history of every version of **HarnessNation+** released going back to
 
 ## Version 3
 
-**HarnessNation+** verison 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
+**HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
 ### 3.8.0.1
 
@@ -400,8 +400,8 @@ Below is a history of every version of **HarnessNation+** released going back to
 
 ## Version 2
 
-**HarnessNation+** verison 2 was an extension for Google Chrome and Mozilla Firefox written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
+**HarnessNation+** version 2 was an extension for Google Chrome and Mozilla Firefox written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
 
 ## Verison 1
 
-**HarnessNation+** verison 1 was an extension for Google Chrome written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
+**HarnessNation+** version 1 was an extension for Google Chrome written for the old [HarnessNation](https://www.harnessnation.com/) platform that crashed in March 2017, and was replaced in July 2017.
