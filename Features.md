@@ -22,7 +22,9 @@ Below are the new features brought to the[HarnessNation](https://www.harnessnati
 
 ## Stud Fee Calculator
 
-**HarnessNation+**'s stud fee calculator has long been a staple feature of the extension. By simply clicking the calculate button added to the "Manage Stallions" page, users will be provided with a recommended stud fee for the selection stallion based off their performance as a sire or on the racetrack. _The formulas used to calculate the stud fee are configurable through the **HarnessNation+** settings popup by clicking on the ![](../raw/refs/heads/main/icons/hn-plus16.png) icon in your browser's extensions bar and looking under the "Stallion Management" section in the "Stallions" tab._
+**HarnessNation+**'s stud fee calculator has long been a staple feature of the extension. By simply clicking the calculate button added to the "Manage Stallions" page, users will be provided with a recommended stud fee for the selection stallion based off their performance as a sire or on the racetrack.
+
+<sup>_The formulas used to calculate the stud fee are configurable through the **HarnessNation+** settings popup by clicking on the ![](../raw/refs/heads/main/icons/hn-plus16.png) icon in your browser's extensions bar and looking under the "Stallion Management" section in the "Stallions" tab._</sup>
 
 ![](../raw/refs/heads/main/web-store/feature-stud-fee-calculator.png)
 
