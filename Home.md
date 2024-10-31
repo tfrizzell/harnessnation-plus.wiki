@@ -1,5 +1,7 @@
 [![build and test](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/tfrizzell/harnessnation-plus/actions/workflows/build-and-test.yml)
 
+# HarnessNation+
+
 Enhance your [HarnessNation](https://www.harnessnation.com) experience with a convenient browser extension!
 
 ## Features
