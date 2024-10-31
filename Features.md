@@ -14,6 +14,10 @@ Below are the new features brought to the [HarnessNation](https://www.harnessnat
 
 ![](../raw/refs/heads/main/web-store/feature-breeding-reports.png)
 
+## Common Ancestor Highlighting
+
+**HarnessNation+** enhances the functionality of the horse pedigree popups by adding shading to common ancestors so users can easily see what kind of crosses exist in any horse's bloodlines.
+
 ## Stallion Scores
 
 **HarnessNation+**'s stallion scores are a new way of grading the performance and prospects of a stallion in the game. Each score comes with a categorization from "Poor" to "Elite", which can be seen in the form of a badge on the "Horse Info", "Breeding Stable", and "Public Stallion Registry" pages, as well as in the "Horse Pedigree" popups. The confidence level indicates how accurate we believe the score to be based off how many racing progeny are driving it.
