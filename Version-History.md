@@ -1,4 +1,6 @@
-**HarnessNation+** is intended to enhance the user experience of players of [HarnessNation](https://www.harnessnation.com/). In doing so, we've implemented the following features, bug fixes, and other enhancements.
+# HarnessNation+
+
+Below is a history of every version of **HarnessNation+** released going back to version 3.0.0, including a change log providing an overview of the changes in each version.
 
 ## Version 3
 
