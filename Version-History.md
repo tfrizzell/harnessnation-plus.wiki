@@ -1,6 +1,8 @@
 **HarnessNation+** is intended to enhance the user experience of players of [HarnessNation](https://www.harnessnation.com/). In doing so, we've implemented the following features, bug fixes, and other enhancements.
 
-## 3.8.0.1 *(Firefox)*
+## Version 3.8
+
+### 3.8.0.1 *(Firefox)*
 
 **Release Date**  
 <date>October 27, 2024</date>
@@ -10,7 +12,7 @@
 |:---------|:----------------------------------------------------|
 | Bug      | Fixed a bug in the way breeding reports are created |
 
-## 3.8.0
+### 3.8.0
 
 **Release Date**  
 <date>October 27, 2024</date>
@@ -23,6 +25,10 @@
 | Enhancement | Updated the grouping thresholds for stallion scores                    |
 | Enhancement | Updated extension branding                                             |
 | Bug         | Fixed an issue preventing breeding reports from downloading in Firefox |
+
+
+
+## Version 3.7
 
 ### 3.7.6.1 *(Google Chrome, Microsoft Edge)*
 
@@ -120,7 +126,9 @@
 |:---------|:---------------------------------|
 | Feature  | Added new stallion score feature |
 
-### Older Versions
+
+
+## Version 3.6
 
 ### 3.6.2
 
@@ -154,6 +162,11 @@
 | Enhancement | Added common ancestor shading when viewing horse pedigree       |
 | Bug         | Updated module loading method to address timing inconsistencies |
 
+
+
+
+## Version 3.6
+
 ### 3.5.0
 
 **Release Date**  
@@ -163,6 +176,10 @@
 | **Type**    | **Description**                          |
 |:------------|:-----------------------------------------|
 | Enhancement | Upgraded from manifest v2 to manifest v3 |
+
+
+
+## Version 3.4
 
 ### 3.4.2
 
@@ -196,6 +213,10 @@
 |:---------|:----------------------------------------------------|
 | Feature  | Added breeding stable broodmare report export (csv) |
 
+
+
+## Version 3.3
+
 ### 3.3.1
 
 **Release Date**  
@@ -216,6 +237,10 @@
 | **Type** | **Description**                             |
 |:---------|:--------------------------------------------|
 | Feature  | Added stallion registry report export (csv) |
+
+
+
+## Version 3.2
 
 ### 3.2.1
 
@@ -239,6 +264,10 @@
 | Enhancement | Added firebase/firestore integration for centralized data store |
 | Enhancement | Revamped options page and colour scheme                         |
 
+
+
+## Version 3.1
+
 ### 3.1.0
 
 **Release Date**  
@@ -249,6 +278,10 @@
 |:---------|:---------------------------------------------------------------------------------------|
 | Feature  | Added stud fee calculator with two formula options: `APEX_FORMULA` and `RIDGE_FORMULA` |
 | Feature  | Added option page to be able to manage supported options                               |
+
+
+
+## Version 3.0
 
 ### 3.0.1
 
