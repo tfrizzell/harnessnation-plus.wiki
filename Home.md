@@ -1,5 +1,3 @@
-Enhance your [HarnessNation](https://www.harnessnation.com) experience with a convenient browser extension!
-
 ## Features
 
 See the [features page](./Features) for a complete list of **HarnessNation+**'s features.
