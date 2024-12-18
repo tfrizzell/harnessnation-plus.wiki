@@ -2,6 +2,21 @@
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
+### 3.8.1
+
+**Release Date**  
+<date>December 1, 2024</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
+**Change Log**  
+| **Type**    | **Description**                                                                                 |
+|:------------|:------------------------------------------------------------------------------------------------|
+| Bug         | Fixed a bug where the copy training feature wasn't being applied to the yearling training table |
+
 ### 3.8.0.1
 
 **Release Date**  
@@ -26,12 +41,12 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
 
 **Change Log**  
-| **Type**    | **Description**                                                        |
-|:------------|:-----------------------------------------------------------------------|
-| Feature     | Added new "copy training" feature for the training centre              |
-| Enhancement | Switched from an options page to a settings popup                      |
-| Enhancement | Updated the grouping thresholds for stallion scores                    |
-| Enhancement | Updated extension branding                                             |
+| **Type**    | **Description**                                                                |
+|:------------|:-------------------------------------------------------------------------------|
+| Feature     | Added new "copy training" feature for the training centre                      |
+| Enhancement | Switched from an options page to a settings popup                              |
+| Enhancement | Updated the grouping thresholds for stallion scores                            |
+| Enhancement | Updated extension branding                                                     |
 | Bug         | Fixed an issue preventing breeding reports from downloading in Mozilla Firefox |
 
 
