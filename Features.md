@@ -16,6 +16,10 @@
 
 **HarnessNation+** enhances the functionality of the horse pedigree popups by adding shading to common ancestors so users can easily see what kind of crosses exist in any horse's bloodlines.
 
+## (Upcoming) Pedigree Pages
+
+**HarnessNation+**'s pedigree pages were a staple feature in versions 1 and 2, providing pedigree pages and catalogs for user-run auctions in similar fashion to those seen in real life. In the upcoming v3.9.0 release, this feature will make its long awaited return. Users will be able to generate pedigree pages, providing a family history going back three generations for any horse they desire. Check out the [HN+ Pedigree Page project](https://github.com/users/tfrizzell/projects/3) for more information on the feature's progress and tentative release date.
+
 ## Stallion Scores
 
 **HarnessNation+**'s stallion scores are a new way of grading the performance and prospects of a stallion in the game. Each score comes with a categorization from "Poor" to "Elite", which can be seen in the form of a badge on the "Horse Info", "Breeding Stable", and "Public Stallion Registry" pages, as well as in the "Horse Pedigree" popups. The confidence level indicates how accurate we believe the score to be based off how many racing progeny are driving it.
