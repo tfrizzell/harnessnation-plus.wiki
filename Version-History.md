@@ -2,10 +2,10 @@
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
-### (Upcoming) 3.9.0
+### 3.9.0
 
 **Release Date**  
-<date>January 1, 2025 <i>(tentative)</i></date>
+<date>January 12, 2025 <i>(tentative)</i></date>
 
 **Browsers**  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
