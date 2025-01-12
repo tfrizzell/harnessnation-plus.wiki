@@ -18,7 +18,7 @@
 
 ![](../raw/refs/heads/main/web-store/feature-common-ancestor-highlighting.png)
 
-## (Upcoming) Pedigree Pages
+## Pedigree Pages
 
 **HarnessNation+**'s pedigree pages were a staple feature in versions 1 and 2, providing pedigree pages and catalogs for user-run auctions in similar fashion to those seen in real life. In the upcoming v3.9.0 release, this feature will make its long awaited return. Users will be able to generate pedigree pages, providing a family history going back three generations for any horse they desire. Check out the [HN+ Pedigree Page project](https://github.com/users/tfrizzell/projects/3) for more information on the feature's progress and tentative release date.
 
