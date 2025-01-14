@@ -2,6 +2,20 @@
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
+### 3.9.0.1
+
+**Release Date**  
+<date>January 13, 2025</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
+**Change Log**  
+| **Type** | **Description**                                                            |
+|:---------|:---------------------------------------------------------------------------|
+| Bug      | Fixed a bug preventing extension generated files from downloading          |
+| Bug      | Fixed a bug preventing extension the catalog creator popup from displaying |
+
 ### 3.9.0
 
 **Release Date**  
