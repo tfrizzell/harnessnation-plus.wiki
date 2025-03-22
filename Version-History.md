@@ -2,6 +2,23 @@
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
+### 3.10.1
+
+**Release Date**  
+<date>March 22, 2025</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Microsoft_Edge_logo_%282019%29.svg/100px-Microsoft_Edge_logo_%282019%29.svg.png" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/120px-Firefox_logo%2C_2019.svg.png" height="30" />
+
+**Change Log**  
+| **Type**    | **Description**                                                                                 |
+|:------------|:------------------------------------------------------------------------------------------------|
+| Enhancement | Improved performance of pedigree generation                                                     |
+| Bug         | Fixed issue with service worker going idle while handling long-running request                  |
+| Bug         | Removed beaten times from bloodline descendants                                                 |
+
 ### 3.10.0
 
 **Release Date**  
