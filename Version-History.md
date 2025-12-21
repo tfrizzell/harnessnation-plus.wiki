@@ -16,6 +16,7 @@
 | **Type**    | **Description**                                                                                 |
 |:------------|:------------------------------------------------------------------------------------------------|
 | Enhancement | Switched to Notifications API to notify users when errors occur in background tasks             |
+| Enhancement | Updated stallion score badge classification ranges                                              |
 | Enhancement | Updated stallion score calculations after performing analysis on the current scores             |
 
 ### 3.11.1
