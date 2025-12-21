@@ -5,7 +5,7 @@
 ### 3.12.0
 
 **Release Date**  
-<date>June 15, 2025</date>
+<date>December 21, 2025</date>
 
 **Browsers**  
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/120px-Google_Chrome_icon_%28February_2022%29.svg.png" height="30" />
