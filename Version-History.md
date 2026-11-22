@@ -2,6 +2,23 @@
 
 **HarnessNation+** version 3 in an extension for Google Chrome, Microsoft Edge, and Mozilla Firefox written to enhance the functionality for players on [HarnessNation](https://www.harnessnation.com/).
 
+### 3.13.0
+
+**Release Date**  
+<date>October 30, 2026</date>
+
+**Browsers**  
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Microsoft_Edge_logo_%282019%29.svg" height="30" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg" height="30" />
+
+**Change Log**  
+| **Type**    | **Description**                                                                                 |
+|:------------|:------------------------------------------------------------------------------------------------|
+| Bug         | Fixed a bug cause HarnessNation API calls to malfunction                                        |
+| Enhancement | Added deep breeding report mode to address missing race summary data                            |
+| Enhancement | Updated firebase to v12.15.0                                                                    |
+
 ### 3.12.0
 
 **Release Date**  
